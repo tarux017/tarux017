@@ -1,16 +1,20 @@
-## Hi there 👋
+### ⚡ Incoming Transmission...
 
-<!--
-**tarux017/tarux017** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```text
+╭── ○ ○ ○ ─────────────────────────────────────────────────────────────────╮
+│ tarun@ubuntu:~/profile$ cat about_me.txt                                 │
+│                                                                          │
+│  ⠀⠀⠀⠀⣠⣴⣶⣾⣿⣿⣿⣿⣶⣦⣄⠀⠀⠀⠀⠀⠀         Name     : Tarun Chouhan                 │
+│  ⠀⠀⢀⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠀⠀             Role     : AI Engineer & Coder           │
+│  ⠀⢀⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀⠀             Origin   : Bhopal, India                 │
+│  ⠀⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⠀             Edu      : BCA Candidate (Excellence Col)│
+│  ⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡄                                                     │
+│  ⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇             Focus    : Desktop Assistants, Ledgers   │
+│  ⠘⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃             Lang     : Python                        │
+│  ⠀⠹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠏⠀             Projects : Jarvis, LocalSync             │
+│  ⠀⠀⠙⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠋⠀⠀                                                     │
+│  ⠀⠀⠀⠀⠈⠉⠛⠛⠛⠛⠛⠛⠉⠈⠀⠀⠀⠀⠀⠀         GitHub   : [github.com/tarux017](https://github.com/tarux017)           │
+│                                                                          │
+│ tarun@ubuntu:~/profile$ ./fetch_live_stats.sh                            │
+│ > Loading GitHub state badges below... █                                 │
+╰──────────────────────────────────────────────────────────────────────────╯
